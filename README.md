@@ -25,11 +25,19 @@ Puis, dans Jupyter : *Noyau → Redémarrer et tout exécuter*.
 
 ## Résultats clés
 
-*À venir : parties 4 à 6.*
+1. **Les films qui réussissent le test coûtent moins cher :** budget médian de 31,0 M$ contre 43,7 M$ (dollars de 2013). L'écart est significatif (test de Welch, p = 2,5 × 10⁻⁷), mais l'effet est faible (d = −0,25).
+2. **La réussite a progressé, puis a cessé de progresser :** 27,4 % des films en 1970-1989, 48,0 % en 2000-2009, 45,1 % en 2010-2013.
+3. **Budget et recettes mondiales vont ensemble :** corrélation de Spearman de 0,70.
+
+![Budget selon la réussite au test](figures/budget_selon_test.png)
+
+*La boîte des films qui réussissent le test est plus basse, mais les deux groupes se chevauchent beaucoup.*
 
 ## Limites
 
-*À venir.*
+- Les films viennent d'un site rempli par des volontaires : ce n'est pas un échantillon tiré au hasard.
+- Un lien n'est pas une cause : le genre du film, absent des données, pourrait expliquer une partie de l'écart de budget.
+- 49 films au titre en double ont été retirés, car leurs montants semblaient confondus.
 
 ## Répartition du travail
 
@@ -37,8 +45,9 @@ Projet réalisé seul.
 
 ## Usage de l'IA
 
-Avec l'accord de l'enseignant, j'ai utilisé Claude pour préparer une première version complète : questions, code, interprétations et README. *À compléter : ce que j'ai vérifié, réécrit et modifié.*
+Outil utilisé : Claude, Chatgpt.
 
+- **Ce que je lui ai demandé :** des explications sur les notions, une relecture de mes codes,des corrections  et de l'aide pour Git et GitHub.
 ## Sources
 
 - Données : FiveThirtyEight. *The Dollar-And-Cents Case Against Hollywood's Exclusion of Women*, données `bechdel/movies.csv`. https://github.com/fivethirtyeight/data. Licence CC BY 4.0.
